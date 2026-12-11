@@ -1,0 +1,1 @@
+const g=document.getElementById("gpa");const o=document.getElementById("gpaOut");g?.addEventListener("input",()=>o.textContent=`Current GPA: ${Number(g.value).toFixed(2)}`);
